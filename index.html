@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Task </title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+   <h1>My Daily Tasks</h1>
+    <p>Stay Organized and get things done today.</p>
+    </header>
+    <main>
+        <section class="add-task">
+            <h2>Add a new task </h2>
+            <form class="task-form">
+                <div class="field">
+                <label for="task-name">Task name</label>
+                <input type="text" id="task-name" placeholder="e.g. finish project report "></div>
+                <div class="field">
+                <label for="due-date">Due Date</label>
+                <input type="date"></div>
+                <div class="field">
+                <label for="priority">Priority</label>
+               <select name="priority" id="priority">
+                <option value="high">High</option>
+                <option value="medium">Medium</option>
+                <option value="low">Low</option>
+               </select>
+             </div>
+                 <button type="button">+ Add Task</button>
+            </form>
+        </section>
+       <section class="filters">
+  <button class="active">All</button>
+  <button>Active</button>
+  <button>Completed</button>
+</section>
+
+<section class="task-list">
+  <h2>My Tasks</h2>
+
+  <ul>
+    <li class="task">
+      <input type="checkbox">
+      <span class="task-name">Complete HTML exercise</span>
+      <span class="badge high">High</span>
+      <span class="due">2026-12-28</span>
+      <button class="edit">Edit</button>
+      <button class="delete">Delete</button>
+    </li>
+
+    <li class="task">
+      <input type="checkbox">
+      <span class="task-name">Practice CSS flexbox</span>
+      <span class="badge medium">Medium</span>
+      <span class="due">2026-12-29</span>
+      <button class="edit">Edit</button>
+      <button class="delete">Delete</button>
+    </li>
+
+    <li class="task">
+      <input type="checkbox">
+      <span class="task-name">Read Git notes</span>
+      <span class="badge low">Low</span>
+      <span class="due">2026-12-30</span>
+      <button class="edit">Edit</button>
+      <button class="delete">Delete</button>
+    </li>
+
+    <li class="task">
+      <input type="checkbox">
+      <span class="task-name">Prepare presentation slides</span>
+      <span class="badge high">High</span>
+      <span class="due">2026-12-31</span>
+      <button class="edit">Edit</button>
+      <button class="delete">Delete</button>
+    </li>
+
+    <li class="task completed">
+      <input type="checkbox" checked>
+      <span class="task-name">Install VS Code</span>
+      <span class="badge low">Low</span>
+      <span class="due">2026-12-25</span>
+      <button class="edit">Edit</button>
+      <button class="delete">Delete</button>
+    </li>
+  </ul>
+  <footer>
+    <p>My Daily tasks - Build with html and css</p>
+  </footer>
+    </main>
+    
+</body>
+</html>
